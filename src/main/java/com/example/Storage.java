@@ -19,10 +19,13 @@ public class Storage {
     private static ArrayList<Employee> tryReadContent() throws FileNotFoundException {
         ArrayList<Employee> empList = new ArrayList<>();
         File file = new File("dolgozok.txt");
-        try(Scanner sc = new Scanner(file)) {
+        try(Scanner sc = new Scanner(file, "utf-8")) {
             while(sc.hasNext()) {
                 String line = sc.nextLine();
                 String[] lineArray = line.split(";");
+                // System.out.print(lineArray[0]);
+                // System.out.print(" ");
+                // System.out.println(lineArray[8]);
                 Employee emp = new Employee();
                 emp.setId(Integer.parseInt(lineArray[0]));
                 emp.setName(lineArray[1]);

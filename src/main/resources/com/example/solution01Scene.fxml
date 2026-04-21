@@ -9,7 +9,7 @@
    <children>
       <Label layoutX="274.0" layoutY="47.0" text="01 feladat" />
       <Button layoutX="43.0" layoutY="22.0" mnemonicParsing="false" onAction="#onClickBackButton" text="Vissza" />
-      <Button layoutX="274.0" layoutY="188.0" mnemonicParsing="false" text="Mutasd" />
+      <Button layoutX="274.0" layoutY="188.0" mnemonicParsing="false" onAction="#onClickShowButton" text="Mutasd" />
       <Label layoutX="246.0" layoutY="87.0" text="A jutalmak összege" />
       <TextField fx:id="resField" layoutX="232.0" layoutY="133.0" onAction="#onClickShowButton" />
    </children>
